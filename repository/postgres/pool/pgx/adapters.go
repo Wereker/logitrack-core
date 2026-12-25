@@ -53,7 +53,7 @@ func mapErrors(err error) error {
 			return fmt.Errorf(
 				"%v: %w",
 				err,
-				core_postgres_pool.ErrViolatesForeignKey,
+				core_postgres_pool.ErrViolatesUniqueConstraint,
 			)
 		}
 	}
