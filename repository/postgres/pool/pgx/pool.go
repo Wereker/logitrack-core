@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	core_postgres_pool "github.com/Wereker/golang-todoapp/internal/core/repository/postgres/pool"
+	core_postgres_pool "github.com/Wereker/logitrack-core/repository/postgres/pool"
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 
